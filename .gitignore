@@ -1,0 +1,31 @@
+# Python / ambiente
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.vscode/
+
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Dados (mantém a estrutura Medalhão via .gitkeep; rebaixável via `etl.py`)
+data/bronze/*
+!data/bronze/.gitkeep
+data/silver/*
+!data/silver/.gitkeep
+data/gold/*
+!data/gold/.gitkeep
+
+# Artefatos binários pesados de modelo e predições temporárias
+models/*.joblib
+models/*.pkl
+experiments/*.parquet
