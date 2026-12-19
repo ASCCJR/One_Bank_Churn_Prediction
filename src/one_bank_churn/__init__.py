@@ -1,4 +1,4 @@
-"""One Bank Churn Prediction — arquitetura modular DS-AI Kit."""
+"""One Bank Churn Prediction — arquitetura modular DS-AI Workflow."""
 
 from pathlib import Path
 

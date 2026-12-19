@@ -1,7 +1,7 @@
 [project]
 name = "one-bank-churn"
 version = "2.0.0"
-description = "Previsão de Churn Bancário (One Bank) — refatorado com arquitetura DS-AI Kit (Medalhão leve, anti-leakage, OOF threshold tuning, SHAP, ROI e Jupytext)."
+description = "Previsão de Churn Bancário (One Bank) — refatorado com arquitetura DS-AI Workflow (Medalhão leve, anti-leakage, OOF threshold tuning, SHAP, ROI e Jupytext)."
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
 dependencies = [

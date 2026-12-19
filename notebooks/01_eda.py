@@ -6,6 +6,7 @@
 #       extension: .py
 #       format_name: percent
 #       format_version: '1.3'
+#       jupytext_version: 1.19.8
 #   kernelspec:
 #     display_name: Python 3
 #     name: python3
@@ -14,7 +15,7 @@
 # %% [markdown]
 # # 01. Análise Exploratória de Dados (EDA) — One Bank Churn
 #
-# Notebook fino no fluxo **DS-AI Kit**:
+# Notebook fino no fluxo **DS-AI Workflow**:
 # - Lê a camada **`data/silver/churn_clean.parquet`** (limpeza determinística linha a linha; mantém `complain` apenas para auditar e comprovar o *data leakage*).
 # - Todos os gráficos usam `src/one_bank_churn/viz.py` no padrão **"pra IA ver"**: **gráfico + descrição calculada + tabela** na mesma célula, sem recorte silencioso de `p99` nos boxplots e com eixos corretos.
 # - Audite as saídas em texto limpo com:

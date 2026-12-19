@@ -1,4 +1,4 @@
-# Regras do Projeto de Ciência de Dados (DS-AI Kit)
+# Regras do Projeto de Ciência de Dados (DS-AI Workflow)
 
 1. **Dados e Medalhão leve:**
    - Nunca altere arquivos em `data/bronze/` (dados brutos imutáveis).

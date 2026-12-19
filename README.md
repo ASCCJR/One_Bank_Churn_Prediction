@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <strong>Medalhão Leve (Bronze → Silver → Gold) · Anti-Leakage · Comparação Com vs. Sem SMOTE · Otimização de Limiar OOF · SHAP · Simulação de ROI · Fluxo Humano + IA (DS-AI Kit)</strong>
+  <strong>Medalhão Leve (Bronze → Silver → Gold) · Anti-Leakage · Comparação Com vs. Sem SMOTE · Otimização de Limiar OOF · SHAP · Simulação de ROI · Fluxo Humano + IA (DS-AI Workflow)</strong>
 </p>
 
 ---
@@ -53,7 +53,7 @@ flowchart LR
 
 ## Evolução da Arquitetura: Protótipo (v1) → Produção Modular (v2)
 
-Este projeto começou como um protótipo exploratório em notebook único no Colab e foi refatorado para a arquitetura **DS-AI Kit** (fluxo híbrido Humano + IA com Jupytext, skills de auditoria e engenharia reproduzível). Os principais avanços obtidos na v2:
+Este projeto começou como um protótipo exploratório em notebook único no Colab e foi refatorado para a arquitetura [**DS-AI Workflow**](https://github.com/ASCCJR/ds-ai-workflow) (fluxo híbrido Humano + IA com Jupytext, skills de auditoria e engenharia reproduzível). Os principais avanços obtidos na v2:
 
 | Dimensão | Protótipo inicial (v1) | Arquitetura modular atual (v2) | Ganho prático |
 | :--- | :--- | :--- | :--- |
