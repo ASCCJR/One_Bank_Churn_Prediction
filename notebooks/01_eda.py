@@ -17,7 +17,7 @@
 #
 # Notebook fino no fluxo **DS-AI Workflow**:
 # - Lê a camada **`data/silver/churn_clean.parquet`** (limpeza determinística linha a linha; mantém `complain` apenas para auditar e comprovar o *data leakage*).
-# - Todos os gráficos usam `src/one_bank_churn/viz.py` no padrão **"pra IA ver"**: **gráfico + descrição calculada + tabela** na mesma célula, sem recorte silencioso de `p99` nos boxplots e com eixos corretos.
+# - Todos os gráficos usam `src/one_bank_churn/viz.py` para gerar visualizações auditáveis em texto (**gráfico + resumo calculado + tabela** na mesma célula), sem recorte silencioso de `p99` nos boxplots e com eixos corretos.
 # - Audite as saídas em texto limpo com:
 #   `uv run .agents/skills/jupytext-notebooks/scripts/read_outputs.py notebooks/01_eda.ipynb`
 

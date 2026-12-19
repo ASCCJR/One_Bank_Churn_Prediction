@@ -63,7 +63,7 @@ Este projeto começou como um protótipo exploratório em notebook único no Col
 | **Otimização de limiar** | Régua fixa `0.30` avaliada no teste | Otimização **OOF em `X_train`** + tabela de dois regimes operacionais | Zero vazamento de validação e `+R$ 121k` de economia adicional no regime irrestrito |
 | **Simulação de ROI** | Comparava perda total vs. ganho incremental | Ambos os cenários na **mesma base contábil** (perda residual + campanha) | Leitura executiva precisa de prejuízo total, economia líquida e ROI |
 | **Inferência de produção** | Feature engineering duplicado fora do Pipeline | `ChurnFeatureEngineer` dentro do `Pipeline` salvo (`predict.py`) | Zero *training-serving skew*; aceita JSON bruto (`Card Type` ou `CardType`) |
-| **Auditoria de notebooks** | 18 gráficos sem representação textual | Helpers *"pra IA ver"* (`viz.py`) + `read_outputs.py` (**0 avisos**) | Gráficos limpos para humanos e tabelas/métricas auditáveis em texto |
+| **Auditoria de notebooks** | 18 gráficos sem representação textual | Visualizações auditáveis (`viz.py`) + `read_outputs.py` (**0 avisos**) | Gráficos limpos para humanos e tabelas/métricas auditáveis em texto |
 
 ---
 
@@ -106,7 +106,7 @@ One_Bank_Churn_Prediction/
 ├── .agents/
 │   ├── rules/ds-workflow.md                  # Regras anti-leakage, Medalhão e src/ vs notebooks/
 │   └── skills/jupytext-notebooks/
-│       ├── SKILL.md                          # Fluxo Jupytext + "pra IA ver"
+│       ├── SKILL.md                          # Fluxo Jupytext + visualizações auditáveis em texto
 │       └── scripts/
 │           ├── read_outputs.py               # Auditoria limpa de .ipynb (sem JSON/base64)
 │           └── profile_data.py               # Perfilamento rápido de CSV/Parquet
@@ -129,7 +129,7 @@ One_Bank_Churn_Prediction/
 │   ├── experiments.py                        # Leitura/escrita de runs.jsonl
 │   ├── train.py                              # CV, tuning OOF, avaliação teste, SHAP e exportação
 │   ├── predict.py                            # Inferência JSON usando o mesmo Pipeline
-│   └── viz.py                                # Helpers "pra IA ver" (gráfico + texto + tabela)
+│   └── viz.py                                # Visualizações auditáveis (gráfico + resumo + tabela)
 ├── tests/test_churn_pipeline.py              # Testes de ETL, anti-leakage, ROI e inferência
 ├── pyproject.toml
 └── .python-version

@@ -4,8 +4,8 @@ description: >-
   Crie, edite, sincronize, execute ou audite notebooks Python/Colab usando
   Jupytext (py:percent), scripts/read_outputs.py e scripts/profile_data.py. Use
   em análises exploratórias (EDA), experimentos de ML e relatórios reproduzíveis
-  locais (uv/python) ou no Google Colab, garantindo saídas legíveis em texto
-  para a IA ("pra IA ver").
+  locais (uv/python) ou no Google Colab, garantindo visualizações e saídas
+  auditáveis em texto.
 ---
 
 # Notebooks com Jupytext e Auditoria de Saídas
@@ -51,7 +51,7 @@ Inspeciona CSV ou Parquet no terminal em segundos (`shape`, dtypes, nulos, dupli
 uv run .agents/skills/jupytext-notebooks/scripts/profile_data.py data/silver/churn_clean.parquet --target churn
 ```
 
-## 4. Saídas legíveis para IA ("pra IA ver")
+## 4. Visualizações auditáveis em texto (gráfico + resumo + tabela)
 
 ### Quando o notebook gerar gráficos ou figuras
 

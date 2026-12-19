@@ -1,4 +1,4 @@
-"""Helpers de visualização no padrão 'pra IA ver': gráfico + descrição + tabela.
+"""Helpers de visualizações auditáveis em texto: gráfico + resumo + tabela.
 
 Todas as funções derivam a figura, o resumo textual calculado e a tabela da
 MESMA agregação, exibindo-os juntos na mesma célula para auditoria via
